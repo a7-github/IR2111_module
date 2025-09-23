@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 1.8,
-          "width": 1.35
+          "drill": 1.0,
+          "height": 1.7,
+          "width": 2.7506
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -58,7 +58,32 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|145370229|123978000|84977553-cea4-4139-8344-efb61c3a6e3c|999c838b-8238-4289-8f02-caff7738c0ea",
+          ""
+        ],
+        [
+          "courtyards_overlap|145370229|85310000|3a1b4fee-cb25-46ee-9c05-6fc5da3c5515|9033acb1-d0fa-4844-8022-c086fb48ddea",
+          ""
+        ],
+        [
+          "courtyards_overlap|158367066|107203000|ac398277-4399-4081-b1be-d1be21a5bcbc|c63107eb-daf2-4009-b490-ce861e021068",
+          ""
+        ],
+        [
+          "courtyards_overlap|158367066|68535000|30df4572-d908-4b23-a8fb-50ef54629c88|74b07211-02b0-40e9-8800-90fc1779496b",
+          ""
+        ],
+        [
+          "unconnected_items|124957500|101338500|6174ab8d-9f2c-480a-b48f-16b9e3d3cd58|0565b5d2-c8be-4807-bb9d-e160d2f76ddd",
+          ""
+        ],
+        [
+          "unconnected_items|141281717|104521000|63646759-7c5c-4f44-ac1d-d831f1689b28|cba4eb17-0ffa-4db7-a708-98e0198eea41",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -190,6 +215,7 @@
         0.0,
         0.5,
         1.0,
+        1.5,
         2.0,
         2.5
       ],
@@ -504,7 +530,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

@@ -685,6 +685,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.286 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener_Small"
+				(at 0 -2.286 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Zener diode, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Zener_Small_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.762 1.016) (xy -0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.016) (xy -0.762 0) (xy 0.762 -1.016) (xy 0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0) (xy -0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -1035,6 +1185,89 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -1638,10 +1871,28 @@
 		(uuid "0b4187fa-7fd7-45e5-b143-0cb9df33b4df")
 	)
 	(junction
+		(at 167.64 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12687672-59e5-4028-9d1f-2ff53fda6cc2")
+	)
+	(junction
+		(at 187.96 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "172d9140-2c7f-4d8b-809e-2c07b9df041a")
+	)
+	(junction
 		(at 115.57 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24256088-b20e-4931-b73a-443e083c39e1")
+	)
+	(junction
+		(at 167.64 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28ce916f-a792-42d4-98ec-244f5d406c7d")
 	)
 	(junction
 		(at 125.73 144.78)
@@ -1692,6 +1943,18 @@
 		(uuid "76ed3bfa-207f-434c-b587-7c1b88e19126")
 	)
 	(junction
+		(at 167.64 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c5cb348-017c-41a7-ad71-59473d1c8d3a")
+	)
+	(junction
+		(at 176.53 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d454ffb-fb21-4dc3-a3f9-b90a3b4af560")
+	)
+	(junction
 		(at 125.73 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1708,6 +1971,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8bc99d4e-a5f4-4b06-955b-83a23f0b6b47")
+	)
+	(junction
+		(at 167.64 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bdcc51d-7270-4674-966d-2b26199da9a0")
 	)
 	(junction
 		(at 125.73 90.17)
@@ -1734,10 +2003,34 @@
 		(uuid "951cf7f6-016e-4042-ba1e-7c0c18ddbaa5")
 	)
 	(junction
+		(at 167.64 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99afb55b-f9b3-47e9-bde5-47b252a29396")
+	)
+	(junction
+		(at 167.64 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ce38a55-7b7b-41f2-8121-460f47a48479")
+	)
+	(junction
 		(at 151.13 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "adb1415a-e1c4-40a2-ac61-30b3c6ce741f")
+	)
+	(junction
+		(at 187.96 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aedaa080-bd0d-4dcf-8d2a-b7d6eff802be")
+	)
+	(junction
+		(at 167.64 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b92a25b4-90ef-4a96-8a20-0296fcada2c2")
 	)
 	(junction
 		(at 157.48 109.22)
@@ -1770,10 +2063,28 @@
 		(uuid "d367c146-c2e5-4a32-b190-fcecbfaee5a2")
 	)
 	(junction
+		(at 187.96 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3ebbe35-77d7-4081-b5b7-83e71ba0726c")
+	)
+	(junction
 		(at 151.13 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d84e5b31-4e80-48ee-818b-4fbd81e75a48")
+	)
+	(junction
+		(at 187.96 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9def06f-44b5-41d4-881f-5f431f22cb2d")
+	)
+	(junction
+		(at 176.53 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f28746af-0d10-4d1d-9bc7-a37430aef69b")
 	)
 	(junction
 		(at 115.57 54.61)
@@ -1787,6 +2098,32 @@
 		(color 0 0 0 0)
 		(uuid "f6bd66c8-09bc-41fc-b465-70c312893835")
 	)
+	(junction
+		(at 167.64 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8791739-3a8d-48be-afa2-940751518e5d")
+	)
+	(wire
+		(pts
+			(xy 187.96 90.17) (xy 199.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04267546-37fa-4ff6-981e-77ec40ee1243")
+	)
+	(wire
+		(pts
+			(xy 167.64 140.97) (xy 167.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "047115e0-2ee6-4a8a-bf0b-e9cc05b8bff0")
+	)
 	(wire
 		(pts
 			(xy 151.13 132.08) (xy 160.02 132.08)
@@ -1796,6 +2133,16 @@
 			(type default)
 		)
 		(uuid "04dcc762-d709-401d-9370-c0c35ea75530")
+	)
+	(wire
+		(pts
+			(xy 187.96 73.66) (xy 187.96 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05762a01-726f-48ab-8f6b-9375861bfa97")
 	)
 	(wire
 		(pts
@@ -1849,6 +2196,36 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 121.92) (xy 167.64 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d7300e6-6c66-4008-821e-0001f1d7c41c")
+	)
+	(wire
+		(pts
+			(xy 167.64 86.36) (xy 167.64 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fc9d7e6-f894-405e-8a22-f7415ac6d791")
+	)
+	(wire
+		(pts
+			(xy 167.64 90.17) (xy 157.48 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fe5d1ed-b811-4d84-bfd5-16791df12d14")
+	)
+	(wire
+		(pts
 			(xy 125.73 54.61) (xy 125.73 57.15)
 		)
 		(stroke
@@ -1876,6 +2253,16 @@
 			(type default)
 		)
 		(uuid "1a8f9be5-9770-4b4f-b136-8539cdd30d40")
+	)
+	(wire
+		(pts
+			(xy 187.96 144.78) (xy 199.39 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b32cedb-30c5-47db-814f-ae7e0dcd431e")
 	)
 	(wire
 		(pts
@@ -1929,7 +2316,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 130.81) (xy 187.96 144.78)
+			(xy 199.39 130.81) (xy 199.39 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1939,7 +2326,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 76.2) (xy 187.96 90.17)
+			(xy 199.39 76.2) (xy 199.39 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1966,6 +2353,26 @@
 			(type default)
 		)
 		(uuid "2b9a7f0d-cae0-40c3-83d0-a919771dc5cd")
+	)
+	(wire
+		(pts
+			(xy 187.96 119.38) (xy 187.96 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd3c94a-8454-4e86-882e-ac61f97dd9b4")
+	)
+	(wire
+		(pts
+			(xy 167.64 67.31) (xy 167.64 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef92976-dd16-45c3-9338-7a06572d206f")
 	)
 	(wire
 		(pts
@@ -2009,6 +2416,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 73.66) (xy 176.53 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f757506-1ea9-4fe6-bf5a-c4794648e3d6")
+	)
+	(wire
+		(pts
 			(xy 146.05 64.77) (xy 151.13 64.77)
 		)
 		(stroke
@@ -2026,6 +2443,16 @@
 			(type default)
 		)
 		(uuid "41475271-648b-43b5-9ef6-c90ae8cfde56")
+	)
+	(wire
+		(pts
+			(xy 167.64 121.92) (xy 168.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46bbf347-5d28-4e9d-8f5b-256c676c9c19")
 	)
 	(wire
 		(pts
@@ -2049,7 +2476,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 90.17) (xy 157.48 90.17)
+			(xy 176.53 90.17) (xy 167.64 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2059,7 +2486,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 67.31) (xy 168.91 67.31)
+			(xy 166.37 67.31) (xy 167.64 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2099,6 +2526,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 80.01) (xy 168.91 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53bb24c9-4f88-4544-996a-34da381bbe57")
+	)
+	(wire
+		(pts
 			(xy 151.13 77.47) (xy 160.02 77.47)
 		)
 		(stroke
@@ -2119,13 +2556,23 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 128.27) (xy 176.53 128.27)
+			(xy 160.02 128.27) (xy 167.64 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5c6fd844-44b8-447f-a4f0-a6267b7a3e73")
+	)
+	(wire
+		(pts
+			(xy 187.96 128.27) (xy 187.96 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60285acc-487d-4329-b234-d88adb11eaf9")
 	)
 	(wire
 		(pts
@@ -2139,7 +2586,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 144.78) (xy 176.53 144.78)
+			(xy 167.64 134.62) (xy 167.64 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d02f13-813c-4436-808e-f97f37054bc2")
+	)
+	(wire
+		(pts
+			(xy 157.48 144.78) (xy 167.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2159,6 +2616,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 82.55) (xy 187.96 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aba6585-9bcf-46c0-9df5-0593601dd51f")
+	)
+	(wire
+		(pts
 			(xy 151.13 64.77) (xy 151.13 69.85)
 		)
 		(stroke
@@ -2166,6 +2633,16 @@
 			(type default)
 		)
 		(uuid "6af8b164-7835-4ab5-87bc-12136195b0d5")
+	)
+	(wire
+		(pts
+			(xy 167.64 67.31) (xy 168.91 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bed1e22-75b6-4c7b-9265-165f02003fea")
 	)
 	(wire
 		(pts
@@ -2206,6 +2683,26 @@
 			(type default)
 		)
 		(uuid "7544d593-5732-4c57-a768-d00feba8f1bf")
+	)
+	(wire
+		(pts
+			(xy 187.96 73.66) (xy 199.39 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7586a721-f800-46e8-9e49-8aa4562bb125")
+	)
+	(wire
+		(pts
+			(xy 167.64 128.27) (xy 176.53 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75acabaa-9ccf-4a15-8142-ab01fdc656bf")
 	)
 	(wire
 		(pts
@@ -2269,13 +2766,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 121.92) (xy 168.91 121.92)
+			(xy 166.37 121.92) (xy 167.64 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "959c08e8-b4b9-49e1-95e7-86cd0d985325")
+	)
+	(wire
+		(pts
+			(xy 187.96 69.85) (xy 187.96 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a8c2d5-4cab-4b04-81a4-a1d6bab06b64")
 	)
 	(wire
 		(pts
@@ -2289,6 +2796,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 128.27) (xy 199.39 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d7673e5-fb68-49a4-9ff3-b97d5eb0330a")
+	)
+	(wire
+		(pts
 			(xy 146.05 80.01) (xy 161.29 80.01)
 		)
 		(stroke
@@ -2296,6 +2813,16 @@
 			(type default)
 		)
 		(uuid "a2520d86-76f9-45c5-97d9-0c9e0b005ec3")
+	)
+	(wire
+		(pts
+			(xy 167.64 134.62) (xy 168.91 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e53d25-cfbd-4af8-ade4-2413697f18c4")
 	)
 	(wire
 		(pts
@@ -2309,7 +2836,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 73.66) (xy 176.53 73.66)
+			(xy 160.02 73.66) (xy 167.64 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2336,6 +2863,16 @@
 			(type default)
 		)
 		(uuid "af60e831-d3a4-4ea6-be83-015c48bbf54d")
+	)
+	(wire
+		(pts
+			(xy 187.96 64.77) (xy 187.96 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2ad6ec6-f19e-4bb9-b30d-a79c71d13f08")
 	)
 	(wire
 		(pts
@@ -2389,6 +2926,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 109.22) (xy 176.53 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c622ee82-c579-4d08-b1b7-e69e4ad47715")
+	)
+	(wire
+		(pts
 			(xy 105.41 69.85) (xy 105.41 54.61)
 		)
 		(stroke
@@ -2429,6 +2976,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 137.16) (xy 187.96 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cda4c0bf-08a7-40a2-a5f9-88b6ca1965cb")
+	)
+	(wire
+		(pts
 			(xy 176.53 73.66) (xy 176.53 74.93)
 		)
 		(stroke
@@ -2439,7 +2996,27 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 80.01) (xy 168.91 80.01)
+			(xy 167.64 80.01) (xy 167.64 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfde565d-fe57-4921-8708-16b716ae2c55")
+	)
+	(wire
+		(pts
+			(xy 187.96 54.61) (xy 176.53 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0781fbe-c0f0-4742-b6c2-bcf1775d28b0")
+	)
+	(wire
+		(pts
+			(xy 166.37 80.01) (xy 167.64 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2469,6 +3046,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 144.78) (xy 176.53 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d84b4415-7722-4bdb-822d-1ca3ce52f700")
+	)
+	(wire
+		(pts
 			(xy 138.43 144.78) (xy 138.43 147.32)
 		)
 		(stroke
@@ -2486,6 +3073,16 @@
 			(type default)
 		)
 		(uuid "d92401bb-251d-48b6-81da-0f6399f22f7f")
+	)
+	(wire
+		(pts
+			(xy 187.96 124.46) (xy 187.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c4284a-0e75-4539-83ea-4f51b470370e")
 	)
 	(wire
 		(pts
@@ -2549,7 +3146,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 134.62) (xy 168.91 134.62)
+			(xy 166.37 134.62) (xy 167.64 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2791,6 +3388,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Small")
+		(at 187.96 67.31 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19845772-7f4d-4aab-9742-a41280bbc42a")
+		(property "Reference" "D7"
+			(at 190.5 66.0399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "uf4007"
+			(at 190.5 68.5799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 187.96 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 187.96 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "051e180c-9503-4b36-b684-b0a2edf74d7c")
+		)
+		(pin "1"
+			(uuid "29e6f2ca-5d24-438e-a693-07ff1ed0b5d2")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 163.83 80.01 90)
 		(unit 1)
@@ -2853,6 +3538,76 @@
 			(project "smd IR2111 module"
 				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener_Small")
+		(at 167.64 125.73 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e8c9272-f8d0-405c-8c97-97464ffdda6f")
+		(property "Reference" "D4"
+			(at 170.18 124.4599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "z18"
+			(at 170.18 126.9999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 167.64 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode, small symbol"
+			(at 167.64 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "347b522d-6617-4e77-b0b7-be547a34f017")
+		)
+		(pin "1"
+			(uuid "9e229d76-7b9d-4c5e-afd2-278221a740a9")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3082,6 +3837,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener_Small")
+		(at 167.64 138.43 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "410a17b8-8a78-4f7d-8253-174b71a6ee02")
+		(property "Reference" "D6"
+			(at 170.18 137.1599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "z18"
+			(at 170.18 139.6999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 167.64 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode, small symbol"
+			(at 167.64 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9a5db602-7092-4b04-a0fe-fe7cabaa41ca")
+		)
+		(pin "1"
+			(uuid "137388a8-66bf-4a70-8c5b-41fd4c1b1afd")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET_Other:Q_NMOS_Depletion_GDS")
 		(at 173.99 134.62 0)
 		(unit 1)
@@ -3156,7 +3981,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 193.04 130.81 180)
+		(at 204.47 130.81 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3165,7 +3990,7 @@
 		(fields_autoplaced yes)
 		(uuid "462cf5b9-8215-4e0b-a20c-9a376eb9bc79")
 		(property "Reference" "J4"
-			(at 194.31 128.2699 0)
+			(at 205.74 128.2699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3174,7 +3999,7 @@
 			)
 		)
 		(property "Value" "out2"
-			(at 194.31 130.8099 0)
+			(at 205.74 130.8099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3183,7 +4008,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
-			(at 193.04 130.81 0)
+			(at 204.47 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3192,7 +4017,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 193.04 130.81 0)
+			(at 204.47 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3201,7 +4026,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 193.04 130.81 0)
+			(at 204.47 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3361,6 +4186,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener_Small")
+		(at 167.64 71.12 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56061c8c-1bfb-4e46-92e9-183453730ccb")
+		(property "Reference" "D3"
+			(at 170.18 69.8499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "z18"
+			(at 170.18 72.3899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 167.64 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode, small symbol"
+			(at 167.64 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2fd08966-1476-4bb9-8981-7b70acbc6692")
+		)
+		(pin "1"
+			(uuid "76063c8c-5603-4333-a1f3-b0ef0d06b99f")
+		)
+		(instances
+			(project ""
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 163.83 121.92 90)
 		(unit 1)
@@ -3423,6 +4318,70 @@
 			(project "smd IR2111 module"
 				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 199.39 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ef7dd8c-e50b-49c9-9b65-40d7b6dc0607")
+		(property "Reference" "H1"
+			(at 201.93 60.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 201.93 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 199.39 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 199.39 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 199.39 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -3567,35 +4526,35 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 193.04 76.2 180)
+		(lib_id "Device:D_Small")
+		(at 187.96 80.01 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7c6c6f5f-445f-403e-aed5-b053c762413f")
-		(property "Reference" "J3"
-			(at 194.31 73.6599 0)
+		(uuid "6ec66a05-5fae-4cac-974f-f121687c22bd")
+		(property "Reference" "D9"
+			(at 190.5 78.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "out1"
-			(at 194.31 76.1999 0)
+		(property "Value" "uf4007"
+			(at 190.5 81.2799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
-			(at 193.04 76.2 0)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 187.96 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3604,7 +4563,183 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 193.04 76.2 0)
+			(at 187.96 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 187.96 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d94332e1-157e-4d97-bae7-a70d5273a883")
+		)
+		(pin "1"
+			(uuid "f1d3044f-2516-4c8a-a41b-3abeecf3a4f8")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 187.96 121.92 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75994bcd-fd30-4c37-b362-f05a63ccca98")
+		(property "Reference" "D8"
+			(at 190.5 120.6499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "uf4007"
+			(at 190.5 123.1899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 187.96 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 187.96 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5bbf8b70-22fe-4a66-8caf-d86346e81363")
+		)
+		(pin "1"
+			(uuid "03f2bb3c-8ecb-443e-9aee-35e7a6a965a2")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 204.47 76.2 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c6c6f5f-445f-403e-aed5-b053c762413f")
+		(property "Reference" "J3"
+			(at 205.74 73.6599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "out1"
+			(at 205.74 76.1999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+			(at 204.47 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3613,7 +4748,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 193.04 76.2 0)
+			(at 204.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3790,6 +4925,70 @@
 			(project "smd IR2111 module"
 				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 199.39 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84af4a82-3d79-4949-bf63-99402be374b9")
+		(property "Reference" "H2"
+			(at 201.93 115.5699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 201.93 118.1099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 199.39 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 199.39 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 199.39 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -4350,6 +5549,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener_Small")
+		(at 167.64 83.82 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d78528b4-019a-4c89-8d8f-a5d317c1fb8d")
+		(property "Reference" "D5"
+			(at 170.18 82.5499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "z18"
+			(at 170.18 85.0899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 167.64 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode, small symbol"
+			(at 167.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cf731cc0-f163-4aa6-be16-3e4a0d3f3933")
+		)
+		(pin "1"
+			(uuid "df0b8c65-1d45-43e3-8dd2-09d404c4893b")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
 		(at 100.33 72.39 180)
 		(unit 1)
@@ -4657,6 +5926,94 @@
 			(project "smd IR2111 module"
 				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 187.96 134.62 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3a5bfaa-e14d-4e75-acd0-e430898050f3")
+		(property "Reference" "D10"
+			(at 190.5 133.3499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "uf4007"
+			(at 190.5 135.8899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MELF-RM10_Universal_Handsoldering"
+			(at 187.96 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 187.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 187.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 187.96 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "18b977e2-fec7-4143-b1d8-288408279568")
+		)
+		(pin "1"
+			(uuid "a35710dc-87af-4250-b716-60435c4ee0ab")
+		)
+		(instances
+			(project "smd IR2111 module"
+				(path "/9012d30e-1836-4544-a495-fdfccc31fc48"
+					(reference "D10")
 					(unit 1)
 				)
 			)
